@@ -1,0 +1,50 @@
+#section-1 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  justify-content: space-evenly;
+  border: 10px solid rgb(188, 234, 245);
+  background-color: rgb(231, 245, 252);
+  height: 500px;
+
+  
+}
+
+#section-1 div {
+  border: 10px solid rgb(209, 220, 233);
+  
+}
+/* Purple card*/
+.b1 {
+  background-color: rgb(178, 135, 214);
+    grid-column-start: 1 ;
+    grid-column-end: 3;
+    
+}
+
+
+
+.b2 {
+  background-color: rgb(143, 135, 214);
+}
+
+.b3 {
+  background-color: rgb(241, 245, 239);
+    grid-column-start: 4;
+    grid-column-end: 5;
+    grid-row-start: 1;
+    grid-row-end: 3;
+ 
+}
+
+.b4 {
+  background-color: rgb(129, 18, 18);
+  
+}
+
+.b5 {
+  background-color: pink;
+  grid-column-start: 2 ;
+    grid-column-end: 4;
+
+}
