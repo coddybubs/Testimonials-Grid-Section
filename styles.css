@@ -2,49 +2,49 @@
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   grid-template-rows: repeat(2, 1fr);
-  justify-content: space-evenly;
-  border: 10px solid rgb(188, 234, 245);
-  background-color: rgb(231, 245, 252);
-  height: 500px;
-
-  
+  gap: 30px;
+  padding: 40px;
+  background-color: hsl(0, 0%, 81%);
+  height: 600px;
+  font-size: 13px;
+  box-sizing: border-box;
 }
 
-#section-1 div {
-  border: 10px solid rgb(209, 220, 233);
-  
+#section-1 article {
+  border-radius: 16px;
+  padding: 20px;
+  box-sizing: border-box;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
-/* Purple card*/
+
+/* Purple card */
 .b1 {
-  background-color: rgb(178, 135, 214);
-    grid-column-start: 1 ;
-    grid-column-end: 3;
-    
+  background-color: hsl(263, 55%, 52%);
+  grid-column-start: 1;
+  grid-column-end: 3;
+  background-image: url(bg-pattern-quotation.svg);
+  background-repeat: no-repeat;
+  background-position: 80% 0%;
 }
-
-
 
 .b2 {
-  background-color: rgb(143, 135, 214);
+  background-color: hsl(217, 19%, 35%);
 }
 
 .b3 {
-  background-color: rgb(241, 245, 239);
-    grid-column-start: 4;
-    grid-column-end: 5;
-    grid-row-start: 1;
-    grid-row-end: 3;
- 
+  background-color: hsl(0, 0%, 100%);
+  grid-column-start: 4;
+  grid-column-end: 5;
+  grid-row-start: 1;
+  grid-row-end: 3;
 }
 
 .b4 {
-  background-color: rgb(129, 18, 18);
-  
+  background-color: hsl(0, 0%, 100%);
 }
 
 .b5 {
-  background-color: pink;
-  grid-column-start: 2 ;
-    grid-column-end: 4;
-
+  background-color: hsl(219, 29%, 14%);
+  grid-column-start: 2;
+  grid-column-end: 4;
 }
